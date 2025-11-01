@@ -2,6 +2,10 @@ const express = require('express')
 const app = express()
 const mongoose = require('mongoose')
 const authRoute = require('./Routes/AuthRoute')
+const postRoute = require('./Routes/PostRoute')
+const followingRoute = require('./Routes/FollowingRoute')
+const commentRoute = require('./Routes/CommentRoute')
+const replyRoute = require('./Routes/ReplyRoute')
 const cookieParser = require('cookie-parser')
 require("dotenv").config();
 
@@ -21,6 +25,10 @@ app.use(
 )
 
 app.use('/', authRoute)
+app.use('/posts', postRoute)
+app.use('/following', followingRoute)
+app.use('/comment', commentRoute)
+app.use('/reply', replyRoute)
 
 
 app.listen(port, () => {

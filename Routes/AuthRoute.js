@@ -1,4 +1,4 @@
-const { Signup, Login, Logout, changePassword, currentUser, forgetPassword, resetPassword } = require("../Controllers/AuthController");
+const { Signup, Login, Logout, changePassword, currentUser, forgetPassword, resetPassword, follow, unfollow } = require("../Controllers/AuthController");
 const authMiddleware = require("../Middlewares/Auth");
 const router = require("express").Router();
 
